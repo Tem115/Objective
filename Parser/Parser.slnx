@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DataBase/DataBase.csproj" />
+  <Project Path="Parser/Parser.csproj" />
+</Solution>
